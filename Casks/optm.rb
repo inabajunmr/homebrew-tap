@@ -1,6 +1,6 @@
 cask "optm" do
-  version "0.1.1"
-  sha256 "d4228e04786f638ee64f54fe4186df181896666fe4410833c5cfc2832470dea5"
+  version "0.1.2"
+  sha256 "a2677c7f130714e3ce1b2344160d727f67f8f400c3e36d94d359c379392beb06"
 
   url "https://github.com/inabajunmr/optm/releases/download/v#{version}/optm-#{version}.zip"
   name "optm"
